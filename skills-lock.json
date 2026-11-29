@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "research-sources": {
+      "source": "SamuelZ12/research-sources",
+      "commit": "8a49ec7119a1603e9b32b60322257170373b5753",
+      "sourceType": "github",
+      "skillPath": "skills/research-sources/SKILL.md",
+      "computedHash": "60a0551d6b3ae4f3e3c68d47dbea2a4f544e8c37d7d6b6208da39bb4392c15d1"
+    }
+  }
+}
